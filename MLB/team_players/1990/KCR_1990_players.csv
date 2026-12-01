@@ -1,0 +1,106 @@
+<html>
+/* Simulation of console-I/O program SimpleParser3,
+   using ConsoleApplet as a basis.  See the file
+   ConsoleApplet.java for more information.
+*/
+
+public class SimpleParser3Console extends ConsoleApplet {
+
+
+   protected String getTitle() {
+      return "Sample program \"SimpleParser3\"";
+   }
+
+
+   protected void program() {
+   
+        /*
+            This program reads standard expressions typed in by the user. 
+            The program constructs an expression tree to represent the
+            exprssion.  It then prints the value of the tree.  It also uses
+            the tree to print out a list of commands that could be used
+            on a stack machine to evaluate the expresion.
+            The expressions can use positive real numbers and
+            the binary operators +, -, *, and /.  The unary minus operation
+            is supported.  The expressions are defined by the BNF rules:
+            
+                    <expression>  ::=  [ "-" ] <term> [ [ "+" | "-" ] <term> ]...
+                    
+                    <term>  ::=  <factor> [ [ "*" | "/" ] <factor> ]...
+                    
+                    <factor>  ::=  <number>  |  "(" <expression> ")"
+                    
+            A number must begin with a digit (i.e., not a decimal point).
+            A line of input must contain exactly one such expression.  If extra
+            data is found on a line after an expression has been read, it is
+            considered an error.
+            
+            The classes for the expression tree are defined as nested 
+            classes below.
+        */
+        
+        while (true) {
+           console.putln("\n\nEnter an expression, or press return to end.");
+           console.put("\n?  ");
+           skipBlanks();
+           if ( console.peek() == '\n' )
+              break;
+           try {
+              ExpNode exp = expressionTree();
+              skipBlanks();
+              if ( console.peek() != '\n' )
+                 throw new ParseError("Extra data after end of expression.");
+              console.getln();
+              console.putln("\nValue is " + exp.value());
+              console.putln("\nOrder of postfix evaluation is:\n");
+              exp.printStackCommands();
+           }
+           catch (ParseError e) {
+              console.putln("\n*** Error in input:    " + e.getMessage());
+              console.putln("*** Discarding input:  " + console.getln());
+           }
+        }
+        
+        console.putln("\n\nDone.");
+
+    } // end program()
+   
+   
+    static class ParseError extends Exception {
+           // Represents a syntax error found in the user's input.
+       ParseError(String message) {
+           super(message);
+       }
+    } // end nested class ParseError
+   
+   
+
+    //-------------------- Classes for Expression Trees ------------------------------
+
+
+    abstract class ExpNode {
+           // An abstract class representing any node in an expression tree.
+           // The following three concrete node classes are subclasses.
+           // Two instance methods are specified, so that they can be used with
+           // andy ExpNode.  The value() method returns the value of the
+           // expression.  The printStackCommands() method prints a list
+           // of commands that could be used to evaluate the expression on
+           // a stack machine (assuming that the value of the expression is
+           // to be left on the stack).
+       abstract double value(); 
+       abstract void printStackCommands();
+    }
+
+    class ConstNode extends ExpNode {
+           // An expression node that holds a number.
+       double number;  // The number.
+       ConstNode(double val) {
+              // Construct a ConstNode containing the specified number.
+          number = val;
+       }
+       double value() {
+             // The value of the node is the number that it contains.
+          return number;
+       }
+       void printStackCommands() {
+             // On a stack machine, just push the number onto the stac

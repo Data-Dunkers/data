@@ -1,0 +1,23 @@
+---------- [Operating System] ----------------------------------
+Property               Value
+Windows 7 Professional
+Name                   Windows 7Professional Service Pack 1
+Features               Terminal Services in Remote Admin Mode, Media Center Edition, Multiprocessor Free
+Edition Type           Professional
+Edition ID             X15-39170
+Key Type               Volume:GVLK
+EULA                   Volume
+SKU                    48 [0x30]
+Language               English
+Safe Mode              No
+Activation Status      Activated
+License Status         Licensed [Windows Operating System - Windows(R) 7, VOLUME_KMSCLIENT channel]
+Genuine                Yes
+Remaining Grace Period 0 (176 Days, 22 Hours, 0 Minutes)
+Checked Build          No
+UAC Enabled            No
+OS Root                C:\WINDOWS\
+Boot Device            \Device\HarddiskVolume1
+System Device          \Device\HarddiskVolume2
+Kernel Version         6.1.7601.18409
+Build Lab              7601.win7sp1_

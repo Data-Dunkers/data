@@ -1,0 +1,350 @@
+9 13:20:41",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:20:43",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:20:46",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:20:48",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:20:49",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:20:52",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:20:53",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:20:56",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:20:57",
+  "value" : {
+    "bpm" : 152,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:21:00",
+  "value" : {
+    "bpm" : 152,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:03",
+  "value" : {
+    "bpm" : 152,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:06",
+  "value" : {
+    "bpm" : 151,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:09",
+  "value" : {
+    "bpm" : 151,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:12",
+  "value" : {
+    "bpm" : 151,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:15",
+  "value" : {
+    "bpm" : 152,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:16",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:17",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:18",
+  "value" : {
+    "bpm" : 155,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:20",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:23",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:25",
+  "value" : {
+    "bpm" : 155,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:26",
+  "value" : {
+    "bpm" : 156,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:27",
+  "value" : {
+    "bpm" : 158,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:30",
+  "value" : {
+    "bpm" : 158,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:33",
+  "value" : {
+    "bpm" : 158,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:36",
+  "value" : {
+    "bpm" : 158,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:37",
+  "value" : {
+    "bpm" : 159,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:38",
+  "value" : {
+    "bpm" : 161,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:41",
+  "value" : {
+    "bpm" : 161,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:43",
+  "value" : {
+    "bpm" : 160,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:44",
+  "value" : {
+    "bpm" : 160,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:46",
+  "value" : {
+    "bpm" : 159,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:48",
+  "value" : {
+    "bpm" : 158,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:49",
+  "value" : {
+    "bpm" : 157,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:50",
+  "value" : {
+    "bpm" : 156,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:53",
+  "value" : {
+    "bpm" : 155,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:56",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:58",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:21:59",
+  "value" : {
+    "bpm" : 152,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:02",
+  "value" : {
+    "bpm" : 154,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:04",
+  "value" : {
+    "bpm" : 153,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:06",
+  "value" : {
+    "bpm" : 152,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:07",
+  "value" : {
+    "bpm" : 151,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:10",
+  "value" : {
+    "bpm" : 151,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:11",
+  "value" : {
+    "bpm" : 150,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:14",
+  "value" : {
+    "bpm" : 149,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:16",
+  "value" : {
+    "bpm" : 148,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:17",
+  "value" : {
+    "bpm" : 147,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:19",
+  "value" : {
+    "bpm" : 146,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:20",
+  "value" : {
+    "bpm" : 145,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:22",
+  "value" : {
+    "bpm" : 143,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:25",
+  "value" : {
+    "bpm" : 143,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:26",
+  "value" : {
+    "bpm" : 144,
+    "confidence" : 1
+  }
+},{
+  "dateTime" : "01/04/19 13:22:27",
+  "value" : {
+    "bpm" : 144,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:22:30",
+  "value" : {
+    "bpm" : 144,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:22:31",
+  "value" : {
+    "bpm" : 145,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:22:32",
+  "value" : {
+    "bpm" : 144,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:22:33",
+  "value" : {
+    "bpm" : 144,
+    "confidence" : 2
+  }
+},{
+  "dateTime" : "01/04/19 13:22:36",
+  "value" :

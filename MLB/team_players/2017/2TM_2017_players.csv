@@ -1,0 +1,290 @@
+.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 11:12:37 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 11:12:37 -0500
+Received: from holes.mr.itd.umich.edu (holes.mr.itd.umich.edu [141.211.14.79])
+	by panther.mail.umich.edu () with ESMTP id m04GCaHB030887;
+	Fri, 4 Jan 2008 11:12:36 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY holes.mr.itd.umich.edu ID 477E5AEB.E670B.28397 ; 
+	 4 Jan 2008 11:12:30 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 99715BAE7D;
+	Fri,  4 Jan 2008 16:12:27 +0000 (GMT)
+Message-ID: <200801041611.m04GB1Lb007221@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 272
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 16:12:14 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 0A6ED42DFC
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 16:12:12 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m04GB1Wt007223
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 11:11:01 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m04GB1Lb007221
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 11:11:01 -0500
+Date: Fri, 4 Jan 2008 11:11:01 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to gsilver@umich.edu using -f
+To: source@collab.sakaiproject.org
+From: gsilver@umich.edu
+Subject: [sakai] svn commit: r39762 - web/trunk/web-tool/tool/src/bundle
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 11:12:37 2008
+X-DSPAM-Confidence: 0.7601
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39762
+
+Author: gsilver@umich.edu
+Date: 2008-01-04 11:11:00 -0500 (Fri, 04 Jan 2008)
+New Revision: 39762
+
+Modified:
+web/trunk/web-tool/tool/src/bundle/iframe.properties
+Log:
+SAK-12596
+http://bugs.sakaiproject.org/jira/browse/SAK-12596
+- left moot (unused) entries commented for now
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From gsilver@umich.edu Fri Jan  4 11:11:52 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.36])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 11:11:52 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 11:11:52 -0500
+Received: from creepshow.mr.itd.umich.edu (creepshow.mr.itd.umich.edu [141.211.14.84])
+	by godsend.mail.umich.edu () with ESMTP id m04GBqqv025330;
+	Fri, 4 Jan 2008 11:11:52 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY creepshow.mr.itd.umich.edu ID 477E5AB3.5CC32.30840 ; 
+	 4 Jan 2008 11:11:34 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 62AA4BAE46;
+	Fri,  4 Jan 2008 16:11:31 +0000 (GMT)
+Message-ID: <200801041610.m04GA5KP007209@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 1006
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 16:11:18 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id C596A3DFA2
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 16:11:16 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m04GA5LR007211
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 11:10:05 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m04GA5KP007209
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 11:10:05 -0500
+Date: Fri, 4 Jan 2008 11:10:05 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to gsilver@umich.edu using -f
+To: source@collab.sakaiproject.org
+From: gsilver@umich.edu
+Subject: [sakai] svn commit: r39761 - site/trunk/site-tool/tool/src/bundle
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 11:11:52 2008
+X-DSPAM-Confidence: 0.7605
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39761
+
+Author: gsilver@umich.edu
+Date: 2008-01-04 11:10:04 -0500 (Fri, 04 Jan 2008)
+New Revision: 39761
+
+Modified:
+site/trunk/site-tool/tool/src/bundle/admin.properties
+Log:
+SAK-12595
+http://bugs.sakaiproject.org/jira/browse/SAK-12595
+- left moot (unused) entries commented for now
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From zqian@umich.edu Fri Jan  4 11:11:03 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.97])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 11:11:03 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 11:11:03 -0500
+Received: from carrie.mr.itd.umich.edu (carrie.mr.itd.umich.edu [141.211.93.152])
+	by sleepers.mail.umich.edu () with ESMTP id m04GB3Vg011502;
+	Fri, 4 Jan 2008 11:11:03 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY carrie.mr.itd.umich.edu ID 477E5A8D.B378F.24200 ; 
+	 4 Jan 2008 11:10:56 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id C7251BAD44;
+	Fri,  4 Jan 2008 16:10:53 +0000 (GMT)
+Message-ID: <200801041609.m04G9EuX007197@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 483
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 16:10:27 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 2E7043DFA2
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 16:10:26 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m04G9Eqg007199
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 11:09:15 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m04G9EuX007197
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 11:09:14 -0500
+Date: Fri, 4 Jan 2008 11:09:14 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to zqian@umich.edu using -f
+To: source@collab.sakaiproject.org
+From: zqian@umich.edu
+Subject: [sakai] svn commit: r39760 - in site-manage/trunk/site-manage-tool/tool/src: java/org/sakaiproject/site/tool webapp/vm/sitesetup
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 11:11:03 2008
+X-DSPAM-Confidence: 0.6959
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39760
+
+Author: zqian@umich.edu
+Date: 2008-01-04 11:09:12 -0500 (Fri, 04 Jan 2008)
+New Revision: 39760
+
+Modified:
+site-manage/trunk/site-manage-tool/tool/src/java/org/sakaiproject/site/tool/SiteAction.java
+site-manage/trunk/site-manage-tool/tool/src/webapp/vm/sitesetup/chef_site-siteInfo-list.vm
+Log:
+fix to SAK-10911: Refactor use of site.upd, site.upd.site.mbrship and site.upd.grp.mbrship permissions
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From gsilver@umich.edu Fri Jan  4 11:10:22 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.39])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 11:10:22 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 11:10:22 -0500
+Received: from holes.mr.itd.umich.edu (holes.mr.itd.umich.edu [141.211.14.79])
+	by faithful.mail.umich.edu () with ESMTP id m04GAL9k010604;
+	Fri, 4 Jan 2008 11:10:21 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY holes.mr.itd.umich.edu ID 477E5A67.34350.23015 ; 
+	 4 Jan 2008 11:10:18 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 98D04BAD43;
+	Fri,  4 Jan 2008 16:10:11 +0000 (GMT)
+Message-ID: <200801041608.m04G8d7w007184@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 966
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 16:09:51 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 9F89542DD0
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 16:09:50 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m04G8dXN007186
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 11:08:39 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m04G8d7w007184
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 11:08:39 -0500
+Date: Fri, 4 Jan 2008 11:08:39 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to gsilver@umich.edu using -f
+To: source@collab.sakaiproject.org
+From: gsilver@umich.edu
+Subject: [sakai] svn commit: r39759 - mailarchive/trunk/mailarchive-tool/tool/src/bundle
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 11:10:22 2008
+X-DSPAM-Confidence: 0.7606
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39759
+
+Author: gsilver@umich.edu
+Date: 2008-01-04 11:08:38 -0500 (Fri, 04 Jan 2008)
+New Revision: 39759
+
+Modified:
+mailarchive/trunk/mailarchive-tool/tool/src/bundle/email.properties
+Log:
+SAK-12592
+http://bugs.sakaiproject.org/jira/browse/SAK-12592
+- left moot (unused) entries commented for now
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From wagnermr@iupui.edu Fri Jan  4 10:38:42 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.90])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 10:38:42 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 10:38:42 -0500
+Received: from shining.mr.itd.umich.edu (shining.mr.itd.umich.edu [141.211.93.153])
+	by flawless.mail.umich.edu () with ESMTP id m04Fcfjm012313;
+	Fri, 4 Jan 2008 10:38:41 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY shining.mr.itd.umich.edu ID 477E52FA.E6C6E.24093 ; 
+	 4 Jan 2008 10:38:37 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 6A39594CD2;
+	Fri,  4 Jan 2008 15:37:36 +0000 (GMT)
+Message-ID: <200801041537.m04Fb6Ci007092@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 690
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 15:37:21 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id CEFA037ACE
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 15:38:17 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id

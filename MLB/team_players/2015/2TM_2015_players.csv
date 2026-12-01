@@ -1,0 +1,327 @@
+.83])
+	by casino.mail.umich.edu () with ESMTP id m04B8Qw9001368;
+	Fri, 4 Jan 2008 06:08:26 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY firestarter.mr.itd.umich.edu ID 477E13A5.30FC0.24054 ; 
+	 4 Jan 2008 06:08:23 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 784A476D7B;
+	Fri,  4 Jan 2008 11:08:12 +0000 (GMT)
+Message-ID: <200801041106.m04B6lK3006677@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 585
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 11:07:56 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 1CACC42D0C
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 11:07:58 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m04B6lWM006679
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 06:06:47 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m04B6lK3006677
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 06:06:47 -0500
+Date: Fri, 4 Jan 2008 06:06:47 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to david.horwitz@uct.ac.za using -f
+To: source@collab.sakaiproject.org
+From: david.horwitz@uct.ac.za
+Subject: [sakai] svn commit: r39753 - in polls/trunk: . tool tool/src/java/org/sakaiproject/poll/tool tool/src/java/org/sakaiproject/poll/tool/evolvers tool/src/webapp/WEB-INF
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 06:08:27 2008
+X-DSPAM-Confidence: 0.6948
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39753
+
+Author: david.horwitz@uct.ac.za
+Date: 2008-01-04 06:05:51 -0500 (Fri, 04 Jan 2008)
+New Revision: 39753
+
+Added:
+polls/trunk/tool/src/java/org/sakaiproject/poll/tool/evolvers/
+polls/trunk/tool/src/java/org/sakaiproject/poll/tool/evolvers/SakaiFCKTextEvolver.java
+Modified:
+polls/trunk/.classpath
+polls/trunk/tool/pom.xml
+polls/trunk/tool/src/webapp/WEB-INF/requestContext.xml
+Log:
+SAK-12228 implmented workaround sugested by AB - needs to be tested against a trunk build
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From david.horwitz@uct.ac.za Fri Jan  4 04:49:08 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.92])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 04:49:08 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 04:49:08 -0500
+Received: from galaxyquest.mr.itd.umich.edu (galaxyquest.mr.itd.umich.edu [141.211.93.145])
+	by score.mail.umich.edu () with ESMTP id m049n60G017588;
+	Fri, 4 Jan 2008 04:49:06 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY galaxyquest.mr.itd.umich.edu ID 477E010C.48C2.10259 ; 
+	 4 Jan 2008 04:49:03 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 254CC8CDEE;
+	Fri,  4 Jan 2008 09:48:55 +0000 (GMT)
+Message-ID: <200801040947.m049lUxo006517@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 246
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 09:48:36 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 8C13342C92
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 09:48:40 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m049lU3P006519
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 04:47:30 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m049lUxo006517
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 04:47:30 -0500
+Date: Fri, 4 Jan 2008 04:47:30 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to david.horwitz@uct.ac.za using -f
+To: source@collab.sakaiproject.org
+From: david.horwitz@uct.ac.za
+Subject: [sakai] svn commit: r39752 - in podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp: css podcasts
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 04:49:08 2008
+X-DSPAM-Confidence: 0.6528
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39752
+
+Author: david.horwitz@uct.ac.za
+Date: 2008-01-04 04:47:16 -0500 (Fri, 04 Jan 2008)
+New Revision: 39752
+
+Modified:
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/css/podcaster.css
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/podcasts/podMain.jsp
+Log:
+svn log -r39641 https://source.sakaiproject.org/svn/podcasts/trunk
+------------------------------------------------------------------------
+r39641 | josrodri@iupui.edu | 2007-12-28 23:44:24 +0200 (Fri, 28 Dec 2007) | 1 line
+
+SAK-9882: refactored podMain.jsp the right way (at least much closer to)
+------------------------------------------------------------------------
+
+dhorwitz@david-horwitz-6:~/branchManagemnt/sakai_2-5-x> svn merge  -c39641 https://source.sakaiproject.org/svn/podcasts/trunk podcasts/
+C    podcasts/podcasts-app/src/webapp/podcasts/podMain.jsp
+U    podcasts/podcasts-app/src/webapp/css/podcaster.css
+
+conflict merged manualy
+
+
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From david.horwitz@uct.ac.za Fri Jan  4 04:33:44 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.46])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 04:33:44 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 04:33:44 -0500
+Received: from workinggirl.mr.itd.umich.edu (workinggirl.mr.itd.umich.edu [141.211.93.143])
+	by fan.mail.umich.edu () with ESMTP id m049Xge3031803;
+	Fri, 4 Jan 2008 04:33:42 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY workinggirl.mr.itd.umich.edu ID 477DFD6C.75DBE.26054 ; 
+	 4 Jan 2008 04:33:35 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 6C929BA656;
+	Fri,  4 Jan 2008 09:33:27 +0000 (GMT)
+Message-ID: <200801040932.m049W2i5006493@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 153
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 09:33:10 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 6C69423767
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 09:33:13 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m049W3fl006495
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 04:32:03 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m049W2i5006493
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 04:32:02 -0500
+Date: Fri, 4 Jan 2008 04:32:02 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to david.horwitz@uct.ac.za using -f
+To: source@collab.sakaiproject.org
+From: david.horwitz@uct.ac.za
+Subject: [sakai] svn commit: r39751 - in podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp: css images podcasts
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 04:33:44 2008
+X-DSPAM-Confidence: 0.7002
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39751
+
+Author: david.horwitz@uct.ac.za
+Date: 2008-01-04 04:31:35 -0500 (Fri, 04 Jan 2008)
+New Revision: 39751
+
+Removed:
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/images/rss-feed-icon.png
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/podcasts/podPermissions.jsp
+Modified:
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/css/podcaster.css
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/podcasts/podDelete.jsp
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/podcasts/podMain.jsp
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/podcasts/podNoResource.jsp
+podcasts/branches/sakai_2-5-x/podcasts-app/src/webapp/podcasts/podOptions.jsp
+Log:
+svn log -r39146 https://source.sakaiproject.org/svn/podcasts/trunk
+------------------------------------------------------------------------
+r39146 | josrodri@iupui.edu | 2007-12-12 21:40:33 +0200 (Wed, 12 Dec 2007) | 1 line
+
+SAK-9882: refactored the other pages as well to take advantage of proper jsp components as well as validation cleanup.
+------------------------------------------------------------------------
+dhorwitz@david-horwitz-6:~/branchManagemnt/sakai_2-5-x> svn merge -c39146 https://source.sakaiproject.org/svn/podcasts/trunk podcasts/
+D    podcasts/podcasts-app/src/webapp/podcasts/podPermissions.jsp
+U    podcasts/podcasts-app/src/webapp/podcasts/podDelete.jsp
+U    podcasts/podcasts-app/src/webapp/podcasts/podMain.jsp
+U    podcasts/podcasts-app/src/webapp/podcasts/podNoResource.jsp
+U    podcasts/podcasts-app/src/webapp/podcasts/podOptions.jsp
+D    podcasts/podcasts-app/src/webapp/images/rss-feed-icon.png
+U    podcasts/podcasts-app/src/webapp/css/podcaster.css
+
+
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From stephen.marquard@uct.ac.za Fri Jan  4 04:07:34 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.25])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Fri, 04 Jan 2008 04:07:34 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Fri, 04 Jan 2008 04:07:34 -0500
+Received: from salemslot.mr.itd.umich.edu (salemslot.mr.itd.umich.edu [141.211.14.58])
+	by panther.mail.umich.edu () with ESMTP id m0497WAN027902;
+	Fri, 4 Jan 2008 04:07:32 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY salemslot.mr.itd.umich.edu ID 477DF74E.49493.30415 ; 
+	 4 Jan 2008 04:07:29 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id 88598BA5B6;
+	Fri,  4 Jan 2008 09:07:19 +0000 (GMT)
+Message-ID: <200801040905.m0495rWB006420@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 385
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 09:07:04 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 90636418A8
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 09:07:04 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m0495sZs006422
+	for <source@collab.sakaiproject.org>; Fri, 4 Jan 2008 04:05:54 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m0495rWB006420
+	for source@collab.sakaiproject.org; Fri, 4 Jan 2008 04:05:53 -0500
+Date: Fri, 4 Jan 2008 04:05:53 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to stephen.marquard@uct.ac.za using -f
+To: source@collab.sakaiproject.org
+From: stephen.marquard@uct.ac.za
+Subject: [sakai] svn commit: r39750 - event/branches/SAK-6216/event-util/util/src/java/org/sakaiproject/util
+X-Content-Type-Outer-Envelope: text/plain; charset=UTF-8
+X-Content-Type-Message-Body: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=UTF-8
+X-DSPAM-Result: Innocent
+X-DSPAM-Processed: Fri Jan  4 04:07:34 2008
+X-DSPAM-Confidence: 0.7554
+X-DSPAM-Probability: 0.0000
+
+Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39750
+
+Author: stephen.marquard@uct.ac.za
+Date: 2008-01-04 04:05:43 -0500 (Fri, 04 Jan 2008)
+New Revision: 39750
+
+Modified:
+event/branches/SAK-6216/event-util/util/src/java/org/sakaiproject/util/EmailNotification.java
+Log:
+SAK-6216 merge event change from SAK-11169 (r39033) to synchronize branch with 2-5-x (for convenience for UCT local build)
+
+----------------------
+This automatic notification message was sent by Sakai Collab (https://collab.sakaiproject.org/portal) from the Source site.
+You can modify how you receive notifications at My Workspace > Preferences.
+
+
+
+From louis@media.berkeley.edu Thu Jan  3 19:51:21 2008
+Return-Path: <postmaster@collab.sakaiproject.org>
+Received: from murder (mail.umich.edu [141.211.14.91])
+	 by frankenstein.mail.umich.edu (Cyrus v2.3.8) with LMTPA;
+	 Thu, 03 Jan 2008 19:51:21 -0500
+X-Sieve: CMU Sieve 2.3
+Received: from murder ([unix socket])
+	 by mail.umich.edu (Cyrus v2.2.12) with LMTPA;
+	 Thu, 03 Jan 2008 19:51:21 -0500
+Received: from eyewitness.mr.itd.umich.edu (eyewitness.mr.itd.umich.edu [141.211.93.142])
+	by jacknife.mail.umich.edu () with ESMTP id m040pJHB027171;
+	Thu, 3 Jan 2008 19:51:19 -0500
+Received: FROM paploo.uhi.ac.uk (app1.prod.collab.uhi.ac.uk [194.35.219.184])
+	BY eyewitness.mr.itd.umich.edu ID 477D8300.AC098.32562 ; 
+	 3 Jan 2008 19:51:15 -0500
+Received: from paploo.uhi.ac.uk (localhost [127.0.0.1])
+	by paploo.uhi.ac.uk (Postfix) with ESMTP id E6CC4B9F8A;
+	Fri,  4 Jan 2008 00:36:06 +0000 (GMT)
+Message-ID: <200801040023.m040NpCc005473@nakamura.uits.iupui.edu>
+Mime-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Received: from prod.collab.uhi.ac.uk ([194.35.219.182])
+          by paploo.uhi.ac.uk (JAMES SMTP Server 2.1.3) with SMTP ID 754
+          for <source@collab.sakaiproject.org>;
+          Fri, 4 Jan 2008 00:35:43 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (nakamura.uits.iupui.edu [134.68.220.122])
+	by shmi.uhi.ac.uk (Postfix) with ESMTP id 8889842C49
+	for <source@collab.sakaiproject.org>; Fri,  4 Jan 2008 00:25:00 +0000 (GMT)
+Received: from nakamura.uits.iupui.edu (localhost [127.0.0.1])
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11) with ESMTP id m040NpgM005475
+	for <source@collab.sakaiproject.org>; Thu, 3 Jan 2008 19:23:51 -0500
+Received: (from apache@localhost)
+	by nakamura.uits.iupui.edu (8.12.11.20060308/8.12.11/Submit) id m040NpCc005473
+	for source@collab.sakaiproject.org; Thu, 3 Jan 2008 19:23:51 -0500
+Date: Thu, 3 Jan 2008 19:23:51 -0500
+X-Authentication-Warning: nakamura.uits.iupui.edu: apache set sender to louis@media.berkeley.edu using -f
+To: source@collab.sakaiproject.org
+From: louis@media.berkeley.edu
+Subject: [sakai] svn commit: r39749 - in bspace/site-manage/sakai_2-4-x/site-manage-tool/tool/src: bun

@@ -1,0 +1,14 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F9E148AD1AFA86D9004CEF1D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E148AC1AFA86D9004CEF1D /* AppDelegate.swift */; };
+		F9E148AF1AFA86D9004CEF1D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E148AE1AFA86D9004CEF1D /* ViewController.swift */; };
+		F9E148B21AFA86D9004CEF1D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F9E148B01AFA86D9004CEF1D /* Main.storyboard */; };
+		F9E148B41AFA86D9004CEF1D /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F9E148B31AFA86D9004CEF1D /* Images.xcassets */; };
+		F9E148B71AFA86D9004CEF1D /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = F9E148B51AFA86D900
